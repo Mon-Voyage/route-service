@@ -1,5 +1,7 @@
 import { MongoClient, type Db } from "mongodb";
+import dotenv from 'dotenv'
 
+dotenv.config()
 let client: MongoClient;
 let db: Db;
 

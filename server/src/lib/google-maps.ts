@@ -1,4 +1,3 @@
-import { error } from "console";
 import { getCachedCoordinates, cacheCoordinates, logApiUsage } from "./mongodb";
 
 const GOOGLE_MAPS_API_KEY = process.env.GOOGLE_MAPS_API_KEY;
